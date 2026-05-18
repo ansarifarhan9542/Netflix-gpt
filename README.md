@@ -4,6 +4,36 @@
 - Configured Tailwindcss
 - Header
 - Login form
+- Sign up Form
+- Form validation
+- UseRef hook
+- Firebase setup
+- Deploying our app to production
+- create signup user Account
+- implement sign in user api
+- created Redux store with userslice
+- Implemented sign out
+- update profile
+- BugFix: sign up user displayName and profile picture update
+- Bugfix: If the user is not logged in Redirect/browse to Login page and vice versa 
+- unsubscribe to the onAuthStateChanged callback
+- Add hardcoded values to the constants file
+- Register tmdb api and create an app and get access token
+- Get data from TMDB now playing movies list API
+- Custom hook for now playing movies
+- create movieslice
+- update score with Trailer video data
+- Embedded the youtube video and make it autoplay and mute 
+- Tailwind classes to make main container look awesome
+- Build secondary component
+- Buid movie list
+- Build movie card
+- TMDB Image CDN url
+- Made the browse page amazing with tailwind css
+- usepopular movies custom hook
+- GPT search page
+- GPT search bar
+- Multi-language feature in our app
 
 #Features
 - Login/sign Up
